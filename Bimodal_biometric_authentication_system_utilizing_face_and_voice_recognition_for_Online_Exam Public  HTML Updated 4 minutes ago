@@ -1,0 +1,560 @@
+Final Year Project Report
+Full Unit – Final Report
+
+
+Bimodal biometric authentication system utilizing face and voice recognition for online exam security
+Kawther Hassan Mohamed
+Naimo Ali Mohamed 
+
+A report submitted in partial fulfilment of the degree of
+BSc in Computer Science
+Supervisor: Abdulle Hassan Mohamud
+
+Department of Computer Science 
+Faculty of computing, SIMAD University
+
+August 2025
+Graduation Project Rights Approval Form
+
+This document certifies that the intellectual property rights of the graduation project titled "[Bimodal biometric authentication system_utilizing face and_voice recognition for Online Exam Public ]" are fully vested in the Faculty of Computing, SIMAD University. By signing this form, we acknowledge that the Faculty of Computing, SIMAD University, holds all ownership rights to the project. The faculty retains the authority to use, publish, and distribute the project materials at its discretion.
+The Faculty of Computing, SIMAD University, is granted the right to publish, distribute, and use the project in its repository or database, in both print and electronic formats, and for educational purposes, including teaching, research, and presentations. These rights are granted in full by us upon signing.
+We acknowledge that this project is the property of the Faculty of Computing, SIMAD University. If we share this project with another entity without proper authorization, we accept full responsibility and are prepared to face any consequences that may arise from such actions.
+
+Student 1 Name: Kawther Hassan Mohamed                                                            			      Signature: __________
+
+Student 2 Name: Naimo Ali Mohamed	                                                                                             Signature: __________
+
+Date: ____8______/____12_______/____2025___________
+
+Approved By
+
+Faculty of Computing 
+SIMAD University 
+
+
+
+Title: Bimodal biometric authentication system utilizing face and voice recognition for online exam security 
+Authors: 
+1.Kawther Hassan Mohamed
+2. 2. Naimo Ali Mohamed 
+Program: Computer Science 
+This thesis has been accepted by the Faculty of Computing at SIMAD University in partial fulfilment of the requirements for the degree of Bachelor science in Computer Science.
+.............................................................................
+Dr. Mohamed Omar Abdullahi
+Dean, Faculty of Computing
+
+Supervisor: Abdulle Hassan Mohamud 
+Signature................................................................ 
+
+
+Committee 1: Nuradin Mohamed Abdikadir 
+Signature................................................................ 
+
+2: Isse Farei Disow 
+Signature…………………………………………. 
+August,11/2025
+
+DECLARATION.A 
+
+“We declare that the following project, titled "Bimodal biometric authentication system utilizing face and voice recognition for online exam security Using Machine Learning," is our own work and does not contain any unacknowledged material from any other sources. This project was undertaken to fulfill the requirements of the bachelor's degree program in Computer Science at SIMAD University. Any references or materials sourced from others have been properly cited and acknowledged. This document represents our independent work and contributions to the academic requirements of our degree program.”
+
+.Name: Kawther Hassan Mohamed 
+Student Signature …………………………………. 
+Name: Naimo Ali Mohamed 
+Student Signature: …………………………… 
+Date: …..……………………….
+
+
+
+
+
+
+
+
+
+
+
+DECLARATION. B
+
+Supervisor’s words
+I hereby declare that I have supervised the preparation of the proposal titled Bimodal biometric authentication system utilizing face and voice recognition for online exam security Using Machine Learning Forecasting submitted by Kawther Hassan Mohamed and Naimo Ali Mohamed, in partial fulfillment of the requirements for the degree of Computer Science at Simad University.
+Throughout the process of research and writing, I have provided guidance, support, and feedback to the students. I confirm that the work presented in this project proposal is original and has not been submitted for any other degree or examination at our university.
+
+Supervisor Name: Abdulle Hassan Mohamud
+Supervisor’s signature…………………………………………………………
+
+Date: ……………………….……….
+
+
+
+
+
+
+
+
+
+
+ACKNOWLEDGEMENTS
+
+Student One: Kawther Hassan Mohamed
+I would like to express my sincere gratitude to everyone who supported and guided me throughout the completion of this project. First, I want to thank my project advisor for their invaluable insights, patience, and guidance, which were instrumental in shaping this work. I am grateful to my family for their unwavering support and encouragement, providing me with the motivation to pursue and complete this project. I also appreciate my friends and colleagues for their assistance and encouragement during challenging times. I would like to extend my appreciation to the faculty and staff at SIMAD University for providing the resources and environment conducive to my studies and research. I am also thankful to the individuals who participated in giving us their information and provided feedback, contributing to the success of this project. Finally, I acknowledge the open-source community and developers whose tools and technologies helped bring this project to life. Without their contributions, this work would not have been possible.
+Student Two: Naimo Ali Mohamed 
+I, Naimo Ali Mohamed, would like to express my deep appreciation to those who supported me throughout this project. I am grateful to my project partner, Kawther Hassan Mohamed, for her collaboration and teamwork, making this project a success. Her commitment and dedication were key in achieving our goals. I also want to thank our project advisor for their invaluable guidance and feedback, which helped us navigate the project's complexities. A special thank you to my family and friends for their encouragement and understanding during this journey. I am thankful to SIMAD University for providing the resources and a conducive learning environment. Finally, I appreciate the broader community of developers and open-source contributors, whose work and innovations played a significant role in our project's development.
+
+ABSTRACT
+
+This project focuses on developing a bimodal biometric authentication system that uses both face and voice recognition to enhance online exam security. The goal is to ensure that only authorized students can access and take exams by using biometric identifier. The system uses computer vision and speech processing techniques for identity verification providing an additional layer of security compared to traditional login methods. Key components include biometric data collection feature extraction real time authentication and integration with exam platforms. This approach is particularly valuable in combating cheating and impersonation supporting secure remote education in Somalia and across Africa.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table Of Contant
+
+CHAPTER ONE	1
+1.1 INTRODUCTION	1
+1.2 BACKGROUND STUDY	1
+1.3 PROBLEM STATEMENT	4
+1.4 RESEARCH QUESTIONS	5
+1.5 RESEARCH OBJECTIVE	5
+1.5.1 General Objective	5
+1.5.2 Specific Objectives	5
+1.6 RESEARCH PURPOSE	5
+1.7 RESEARCH SCOPE	6
+1.8 SIGNIFICANCE OF THE STUDY	7
+CHAPTER TWO	8
+LITERATURE REVIEW	8
+2.1 INTRODUCTION	8
+2.2 RELATED WORK	8
+2.3 Technology Use	10
+2.4 Existing system	12
+2.5 Comparison between Existing systems	15
+2.6 Gap analysis	16
+2.8 Proposed Solutions Model	18
+CHAPTER THREE	20
+SYSTEMS ANALYSIS AND DESIGN	20
+3.1 User requirements gathering and analysis	20
+3.1.1 Requirement Gathering	20
+3.1.1.1 Preliminary Investigation	20
+3.1.1.2 Current Systems	21
+3.1.1.3 The Limitations of the Current System	21
+3.1.1.4 Data Gathering	22
+3.2 Requirement Analysis	22
+3.2.1 UML	22
+3.2.3 Technical feasibility	24
+3.2.2.1 Operational Feasibility	24
+3.2.2.2 Schedule Feasibility	24
+3.2.2.3 Feasibility Report	25
+3.3 Requirement Specification	25
+3.3.1 New Proposed System	25
+3.3.2 Solution Strategy	25
+3.3.3 System Requirement Specification	26
+3.3.4 List of Events	26
+Chapter Four	27
+System Design and Implementation	27
+4.1 Introduction	27
+4.2 Architectural Design	27
+4.3 Coding	28
+4.4 Training	31
+4.4.1 Facial Recognition	31
+4.4.2 Voice Recognition	32
+4.4.3 YAMNet Model Details	33
+4.4.4 DeepFace Model Details	33
+4.5 System Snapshots	34
+4.6 Documentation	38
+Chapter Five	39
+RECOMMENDATION & CONCLUSION	39
+5.1 Introduction	39
+5.2 Conclusion	39
+5.3 Contribution	40
+5.4 Limitations	40
+5.5 Future Enhancement	40
+REFRENCES	42
+APPENDIX A	45
+
+LIST OF TABLES
+Table 2.1  Comparison Between Existing Systems And Proposed system	20
+
+    
+LIST OF FIGURES
+
+Figure 2.1  ID Verification...............	13
+Figure 2.2  Live Protecting	13
+Figure 2.3  LockDownBrowser                 	14
+Figure 2.4  Respondus Monitor                                              14
+Figure 2.5  Facial recognition	15
+Figure 2.6 ID verification                                                   	15
+Figure 2.7  Browser Locking 	16
+Figure 2.8  Live protecting   	17
+Figure 2.9  Face recognition	17
+Figure 2.10  Face recognition	17
+Figure 2.11  Proposed Solution	21
+Figure 3.1  Use Case Diagram bimodal authentication system 	25
+Figure 3.2  Sequence diagram	25
+Figure 4.1  System Architecture	31
+Figure 4.2  Home Page	41
+Figure 4.3  Admin Login	42
+Figure 4.4  Admin Dashboard	42
+Figure 4.5  Teacher Login	42
+Figure 4.6  Teacher Dashboard	43
+Figure 4.7  Student Logging	43
+Figure 4.8  Student Login Verify Face	44
+Figure 4.9  Student Trying to Login Another Student's	44
+Figure 4.10  Speech Detected During Exam	45
+
+LIST OF ABBREVIATIONS AND SYMBOLS
+
+AI	          -Artificial Intelligence
+CNN	          -Convolutional Neural Network
+SQL	          -Structured Query Language
+MySQL	    -My Structured Query Language (open-source RDBMS)
+LMS	          -Learning Management System
+ID	          -Identification
+YAMNet	    -Yet Another Mobile Network (Google’s pre-trained audio classifier)
+PIN	          -Personal Identification Number
+
+
+CHAPTER ONE 
+INTRODUCTION
+1.1 INTRODUCTION
+As online education and remote learning become more common, it's important to have strong systems to protect the integrity of online exams. This study focuses on creating and using a bimodal biometric authentication system, which combines facial recognition and voice monitoring to make online exams more secure. The system uses DeepFace for facial identification and YAMNet to detect any unauthorized voices during the exam. the research was driven by the need to address the limitations of traditional authentication methods and improve the reliability of online assessments. The study outlines the development process, the integration of machine learning models, and the design of a user-friendly web application accessible to students, teachers, and administrators.
+1.2 BACKGROUND STUDY
+In today's educational landscape, the online examination system has become crucial, particularly due to the challenges posed by the coronavirus disease 2019 (COVID-19) pandemic (Alii M. Al-Ghonmein, 2024). Despite its advantages in expediting result dissemination and reducing resource consumption, online examinations face significant security threats like leakage, cheating, fraud, and hacking, which hinder their widespread adoption. Online examination systems (OESs). Also known as e-assessments or computer-based tests (Yahia Alemami, 2024)
+ Artificial intelligence (AI) integration in online exams has bolstered security through facial and voice recognition technology, surpassing human capabilities in some cases. Professors and students alike find AI-powered testing systems simplify tasks and enhance convenience. As AI methods continue to evolve, online exams are expected to become even more secure and autonomous, potentially eliminating the need for human involvement in the future (Khaldun G. Al-Moghrabi, 2024). 
+Biometric authentication, encryption for data security, and spyware for e-monitoring are integrated to mitigate threats such as collusion and unauthorized internet access. Evaluation of the system demonstrates promising results in enhancing security and authentication for online exams. (Saleh Atiewi,2024).
+Security in online examinations is a critical need among educators. Increasing learning demands the rise of Internet usage, high cost of running face to face examinations, and the need to provide students with immediate feedback, have all together brought about a paradigm shift This shift from traditional pen and paper to the adoption and use of online examinations makes the examination accessible at any time, on any smart device, and from anywhere (Said,2022). 
+The most common Moodle plugins related to security of online examination include Safe Exam browser (SEB) iSpringSuite Quiz Maker, Plagiarism Check (Turnitin), and Video Assistant Invigilator (VAI). When SEB is enabled, Moodle is automatically locked from using any other web browsers and becomes fully operating in a state where additional tabs are disabled, navigation is restricted, and the cut/copy/paste and right-clicks remain inactive (S. Ally,2022). The Video Assistant Invigilator (VAI) is an artificial intelligence (AI), and human based proctoring tool useful for detection of facial, voice, mobile phone, distraction, multiple people, and live proctoring wherein invigilators monitor multiple candidates in a single view. The Turnitin plagiarism plugin is useful for checking similarities in text to validate submitted text. (Ally, 2022).
+The growth in popularity of blended learning and distance education gave birth to online exams This has seen several scholars gaining a keen interest to understand the effects of online exams on students considering that, online exams are conducted in an environment that differs from that of the traditional in-class paper-based exams (Ngqondi Tembisa,2021). For example, longitudinal study sought to compare traditional exams against an online exam that was monitored in real-time by a remote proctor using a webcam. Their online exam was arguably set up in a manner reported in found that students’ performance in traditional and online exams were comparable (Pardon Maoneke,2021). However, delays were observed in online exams where the students were asked to draw a diagram. Also, 2% of the students had privacy concerns, a single incident of cheating was noted and not more than 5% experienced technical problems. Approximately 70% indicated that remote monitoring made it difficult to cheat and 80% indicated that they would write an online exam again if given a chance (Hope Mauwa,2021). Similarly, note that remote live proctor made most students feel supported and worry less something that allowed them to concentrate on their exam. Also, some students felt that this enhanced the credibility of their course and felt ―valued by the institution However, a group of students were anxious because of a long authentication process while United Kingdom-based students expressed concern over giving a stranger access to their desktop and personal information. (Ngqondi Tembisa,2021).
+Somalia has been impacted significantly by the COVID-19 pandemic as soon as it reached its shores. Universities resorted to alternative online learning platforms, which have become one of only ways to deal with these unprecedented circumstances. Immediately after adopting the online teaching and learning mode, the next challenge was how to administer exams. This raised critical questions of about fairness and reliability. Thus, universities have opted for online exams seizing different devices available for this purpose or one of their own to conduct mid-term and finals. (YUSUF, 2020).
+Person recognition plays a crucial part in many applications (Dilip Kumar, 2023) The essential task in person recognition is to create an association between personal identity and an individual. A person can be recognized in three ways: (i) Token-based (ii) Knowledge-based (iii) Biometric Recognition. Knowledge-based recognition recognizes the person based on what he knows (Password, Cryptographic key or Personal Identification Number (PIN)) Biometric authentication system (BAS) overcomes the need to remind a password or carry a card as it requires the person to be present at the time of authentication (Mahesh Kumar,2023). As a result, the identity of the user is difficult to lose, forge, duplicate or forgotten. 
+Mostly used physiological biometric traits are iris, palm print, face and fingerprint. These modalities are unique for a person results in uniqueness, permanence, and non-repudiation of biometrics. When compared to the other biometric modalities, iris and fingerprint is widely used in various applications due to its properties such as uniqueness and stability (Mulagala Sandhya,2023)
+The voice and facial modalities of the bimodal system were chosen for their ease of acquisition and minimal intrusion into the participants. These modalities allow for simple data manipulation, enabling the implementation of artificial data augmentation schemes to prevent model overfitting. Additionally, it is essential to note that these traits are not mutually dependent, allowing the combination of databases with similar characteristics to increase the amount of available information, as demonstrated in our work, to fill in missing data. (Beladgham, 2024).
+ Face Recognition is the most popular way to identify a person. It is found to be in use in public security-based applications like automated border control (ABC), person identification at airports, in healthcare for monitoring patients as well as staff, security in the banking sector, access control in organizations, and in education sector for students and staff identification. (Jaya S. Mane, 2023) 
+Voice recognition system is to automate the verification and storage process through which individual characteristics are identified. aim of system robustness and stability can be achieved which can result in having valuable voice recognition implementations that may be proceeded with gender identification to other more complex applications of the kind. (Pranav Khare, 2023)
+1.3 PROBLEM STATEMENT
+Online education platforms have gained immense popularity, leading to an increased reliance on online examinations. However, the security and integrity of these exams are jeopardized by the limitations of traditional authentication methods like passwords or PINs. These methods are prone to security breaches, including cheating and impersonation. There is a pressing need for more secure and reliable authentication methods in online examination systems to combat these vulnerabilities. Enhancing the security of online exams is crucial for maintaining their credibility and ensuring fair assessment. Improved authentication methods can significantly reduce the risks of unauthorized access and cheating, thereby preserving the integrity of online education. The primary objective is to develop an advanced Bimodal Biometric Authentication System, Online education platforms have gained immense popularity, leading to an increased reliance on online examinations. However, the security and integrity of these exams are jeopardized by the limitations of traditional authentication methods like passwords or PINs. These methods are prone to security breaches, including cheating and impersonation. There is a pressing need for more secure and reliable authentication methods in online examination systems to combat these vulnerabilities. Enhancing the security of online exams is crucial for maintaining their credibility and ensuring fair assessment. Improved authentication methods can significantly reduce the risks of unauthorized access and cheating, thereby preserving the integrity of online education. The primary objective is to develop an advanced Multimodal Biometric Authentication System.
+1.4 RESEARCH QUESTIONS
+ 1. How can a resilient, integrated bimodal biometric authentication framework be effectively designed and developed? 
+2. What is the accuracy and reliability of the developed system in authenticating users in online exam environments? 
+3. What are the key findings and gaps in existing studies related to bimodal biometric authentication systems? 
+4. How can user-friendly interfaces and accessibility features be integrated into the biometric authentication system to enhance user experience and inclusivity? 
+1.5 RESEARCH OBJECTIVE 
+1.5.1 General Objective 
+The main objective of this project is to develop and evaluate a bimodal biometric authentication system that utilizes both face and voice recognition technologies to enhance the security of online examination. 
+1.5.2 Specific Objectives 
+1. To create a resilient, integrated bimodal biometric authentication framework. 
+2. To evaluate the system's accuracy and reliability in online exam authentication. 
+3. To integrate user-friendly interfaces and accessibility features into the system, enhancing user experience and inclusivity. 
+1.6 RESEARCH PURPOSE 
+In light of the shortcomings of traditional online exam authentication methods, such as username/password combinations or single-mode biometric authentication, which are vulnerable to security breaches like identity theft and impersonation, there's a growing need for more robust solutions. This study proposes leveraging bimodal authentication and integrating face and voice recognition technologies. By combining these biometric modalities, the system aims to bolster security measures, making it substantially harder for unauthorized individuals to access the exam platform or impersonate legitimate test-takers, thus enhancing the integrity of online assessments. Need for bimodal Approach While individual biometric modalities like face recognition or voice recognition provide a certain level of security, they may still be vulnerable to spoofing attacks or errors. Combining multiple biometric modalities enhances the overall security and reliability of the authentication system, as it requires the simultaneous verification of multiple unique characteristics. Our motivation also lies in the growing demand for remote learning and online certification programs, especially in the wake of global events such as the COVID-19 pandemic. As educational institutions and certification bodies increasingly rely on online assessment platforms, the need for robust security solutions becomes paramount to ensure the integrity of the examination process.
+ 1.7 RESEARCH SCOPE 
+The study focuses on advancements in facial recognition and voice recognition technologies up to 2024. It examines current applications, challenges, and innovations in these fields, particularly in the context of securing online exams. The research does not speculate on future trends or technologies beyond 2024 but instead provides a comprehensive analysis of existing systems and their effectiveness.
+The research adopts a global perspective, analyzing international trends in the adoption of biometric authentication systems for online exams. It compares approaches from universities, institutions, and organizations worldwide, without focusing on any specific country or region. This broad scope allows for a diverse understanding of how these technologies are implemented across different cultural, regulatory, and educational contexts.
+The study is centered on bimodal biometric authentication, specifically the integration of facial recognition and voice recognition technologies. It evaluates these systems based on three key criteria: Accuracy: How reliably these technologies can identify and verify individuals. Security: Their ability to prevent cheating, impersonation, and unauthorized access. Usability: The ease of implementation and user experience for both institutions and students. The research excludes other biometric methods face and voice and traditional authentication systems (e.g., passwords or PINs). Instead, it focuses on the unique advantages and challenges of combining facial and voice recognition for online exam security.
+1.8 SIGNIFICANCE OF THE STUDY 
+The significance of this project is in addressing critical challenges inherent in online examination security through the development and implementation of a bimodal authentication system. By integrating facial and voice recognition technologies, the proposed system offers a substantially enhanced level of security and integrity for online assessments. This advancement is pivotal in maintaining the credibility of academic evaluations conducted in virtual environments, safeguarding against various forms of cheating and impersonation that threaten the fairness and reliability of the assessment process. This project also contributes to the broader advancement of biometric authentication technology by showcasing the efficacy of bimodal approaches in enhancing security in virtual learning environments. By providing insights into the development, implementation, and evaluation of biometric authentication systems, the study lays the groundwork for future research and innovation in this field. Ultimately, the proposed bimodal authentication system holds the promise of fostering trust, fairness, and integrity in online examinations, benefiting stakeholders across educational and organizational domains.
+
+
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER TWO 
+  LITERATURE REVIEW
+2.1 INTRODUCTION
+The rise of online learning and assessment platforms has highlighted significant security challenges particularly in verifying examinee identities. Traditional methods like passwords and PINs are increasingly vulnerable prompting the need for more robust solutions such as biometric authentication which uses unique physiological or behavioral traits like facial features or voice patterns. Face and voice recognition in particular have gained traction due to their non-intrusive nature and ease of integration. Combining these modalities into a bimodal system can enhance security by reducing impersonation risks and enabling continuous authentication during exams. This chapter reviews existing systems, technology we want use, related work.
+2.2 RELATED WORK
+According to Amoako and Osunmakinde (2020). their study explores the use of bimodal biometrics authentication to enhance the security and integrity of non-venue-based assessments in Open Distance E-Learning (ODEL) environments. The research evaluates the effectiveness of combining two biometric modalities such as facial recognition voice recognition to verify the identity of learners during remote assessments. The findings indicate that bimodal biometric systems provide higher accuracy and reliability compared to unimodal systems, significantly reducing the risks of impersonation and fraudulent activities. However, the authors also highlight challenges such as increased computational requirements and longer processing times associated with bimodal systems. This research contributes to the field by demonstrating the potential of bimodal biometrics to improve the trustworthiness and security of assessments in ODEL environments, offering a more robust solution for identity verification in e-learning platforms (Amoako & Osunmakinde, 2020).
+Byahatti & Shettar (2020) said that they proposed a system that uses four fusion techniques: feature level (concatenating face and speech features), score level (using the 34max-min approach) rank level (using borda count) and decision level (using logical conjunction). Linear Predictive Coefficient (LPC) features and Mel Frequency cepstral Coefficients (MFCCs) were employed for voice identification, while Log Gabor and Local Binary Pattern techniques were used for facial feature extraction. Their approach used a KNN classifier to make decisions, and ROC curves were used to assess performance along with variables including accuracy, false acceptance rate (FAR), false rejection rate (FRR), and false acceptance rate (FAR). This work presented a novel method for multimodal biometric systems and showed how cutting-edge fusion methods can improve precision and security. (Byahatti & Shettar, 2020).
+According to Rukhiran et al. (2023) state that their investigation explores the use of biometric recognition systems in educational environments and assesses how successful 35 they are at confirming an individual's identity in contrast to conventional techniques. They evaluate unimodal, multimodal, and semi-multimodal biometric technologies using an Internet of Things framework. Key findings show that unimodal fingerprint systems and unimodal facial biometric systems both provide very good support. Multimodal and semi-multimodal systems, on the other hand, have better precision, but they also cost more and need more handling time. By highlighting the potential of Internet of Things based biometric systems to improve identity verification procedures, this research advances our understanding of biometric recognition in smart educational applications (Rukhiran et al., 2023).
+According to Zhu and Chenglong (2021) their research explores the integration of biometric authentication and blockchain technology to enhance the security and reliability of online examination systems. The study evaluates the effectiveness of biometric systems such as facial recognition and fingerprint scanning in verifying the identity of candidates during online exams. Additionally, the authors propose a blockchain-based framework to ensure the integrity and immutability of examination data. Key findings reveal that biometric authentication significantly reduces the risk of impersonation while blockchain technology provides a tamper-proof record of exam activities. However, the authors also highlight challenges such as the computational overhead of blockchain and the need for robust anti-spoofing measures in biometric systems. This research advances the field by demonstrating the potential of combining biometric authentication with blockchain to create secure and trustworthy online examination platforms (Zhu & Chenglong 2021).
+According to Alharbi & Alshanbari (2023) claim to have created a multimodal biometric identification system that combines voice recognition using Gaussian Mixture Models (GMM) with face recognition using FaceNet. By combining the advantages of speech and face recognition technology score-level fusion was used to increase authentication accuracy. In comparison to earlier approaches, their testing showed a notable decrease in the equal mistake rate indicating the efficacy of their strategy in multimodal biometric authentication systems (Alharbi & Alshanbari 2023).
+2.3 Technology Use
+DeepFace is an advanced deep learning-based facial recognition system designed to identify and verify human faces. By using techniques such as convolutional neural networks (CNNs), DeepFace achieves human-level accuracy in face verification tasks. The technology involves capturing facial images during the initial registration phase and storing them securely in a database. When the exam begins, the system captures a live image of the examinee through their webcam, compares it with the reference image stored earlier, and authenticates their identity. This real-time process ensures that only the registered student can proceed with the exam, adding an extra layer of security to online assessments. DeepFace also excels in its ability to handle variations in lighting, facial expression, and camera angles. This makes it an ideal tool for verifying identities in dynamic, uncontrolled environments, such as online exams. (Wang and Deng 2020) highlight the importance of this technology in face verification applications and its remarkable performance in various real-world scenarios. By utilizing DeepFace for authentication, the online examination system can ensure that the person sitting for the test is indeed the registered student, preventing any potential impersonation or fraudulent activities during the exam.
+YAMNet, a pre-trained deep learning model crafted by Google, stands out in the realm of audio event detection, adept at recognizing a broad spectrum of sounds such as human speech, animal calls, and ambient noise. Built on a rich dataset covering 521 unique audio categories, YAMNet proves to be exceptionally versatile for real-time sound monitoring (Wilson et al., 2017). When applied to online examination platforms, YAMNet can actively track the auditory surroundings of the test-taker. By identifying unauthorized conversations or unusual sounds that might hint at malpractice, the system can promptly notify the examinee, ensuring the testing environment stays controlled and fair (Zhang et al., 2021). One of YAMNet’s standout features is its remarkable precision in analyzing and categorizing audio data, establishing it as a trustworthy mechanism for upholding the integrity of exams (Betton-Ployon et al., 2020). Beyond educational contexts, YAMNet’s advanced detection abilities extend to various real-world applications, from monitoring railway environments to maintaining quiet in examination spaces (Wang et al., 2022). Its pre-trained framework allows for effortless incorporation into systems without demanding significant additional training, presenting a budget-friendly and streamlined approach to detecting unauthorized noises during online tests (Li et al., 2021). This capability is instrumental in preserving the authenticity of the assessment process by minimizing the potential for cheating through external sound-based interventions.
+Python is a versatile and widely-used programming language, renowned for its simplicity and readability, making it an excellent choice for web development (Pérez et al., 2021). Django, a high-level Python web framework, further enhances productivity by providing built-in features such as an admin interface, an ORM system, and robust security measures, which streamline the development of secure and maintainable web applications (Kumar et al., 2020). MySQL, a popular open-source relational database management system (RDBMS), is often paired with Django due to its scalability, reliability, and efficient data handling capabilities (Zhang et al., 2022). The seamless integration of MySQL with Django through the Django ORM allows developers to manage and query data effectively, making it a preferred choice for web-based systems (Li et al., 2021). Together, Python, Django, and MySQL form a powerful stack for building modern, data-driven web applications (Wang et al., 2023).
+2.4 Existing system
+Examity is an online proctoring service that ensures exam integrity by verifying the identity of the test-taker and monitoring their behavior during remote exams of the core features of Examity’s cheating protection system is facial recognition which creates a secure testing environment by confirming that the person taking the exam is indeed who they claim to be This works by analyzing the test-takers face in real-time and comparing it to a pre-registered photo ensuring a reliable identity match. the programing language Php for the database MYSQL for webdevelopment Html, CSS, JavaScript, Python. Examity features include ID Verification: Before the exam starts, students must verify their identity.Live or Automated Proctoring: Examity offers both live proctoring (where a human monitors the exam in real time) and automated proctoring (using AI to flag suspicious activity). Behavioral Monitoring: It tracks behaviors like eye movements head position, and suspicious screen activity to ensure that students follow exam protocols.
+           
+Figure 2.1 ID Verification                    Figure 2.2 Live Protecting                   
+Respondus is a comprehensive platform developed by Respondus Inc. to help instructors create manage and secure online exams while minimizing the risk of cheating. The system has two features: LockDown Browser introduced in 2008 and Respondus Monitor introduced in 2012. These tools work together to ensure a secure online testing environment by restricting access to unauthorized resources and offering remote proctoring.  it leverages technologies like PHP for web development, JavaScript for interactive features, and MySQL for database management. Benefits include enhanced security a user-friendly interface and scalability making it ideal for large institutions. Limitations include device dependency technical issues potential false positives from automated monitoring and privacy concerns related to webcam usage which may raise ethical and legal questions.
+
+Figure 2.3 LockDownBrowser             Figure 2.4 Respondus Monitor                                                                               
+				 
+Honorlock is an online proctoring service designed to ensure academic integrity during remote exams It helps educational institutions prevent cheating by monitoring students through artificial intelligence (AI) and live proctors. Using a combination of webcam and screen-sharing Technology. Honorlock keeps track of the student’s actions including their environment and browser activity during an exam. The app also features a browser extension that locks down unauthorized websites to maintain exam security. Honorlock was developed by Honorlock Inc. developed Honorlock 2014 and based in the United States. The platform was created using a variety of technologies including web development languages like HTML, CSS, JavaScript, and Python, for the database use MYSQ and also created using a machine learning tools like TensorFlow and OpenCV for the AI monitoring. Honorlock’s main limitation is that like most AI-driven systems it may occasionally have false positives flagging innocent actions or failing to detect more subtle cheating tactics.
+        
+Figure 2.5 Facial recognition                 Figure 2.6  ID verification
+                                                                                
+
+Figure 2.7 Browser Locking 
+   Canvas quiz
+Canvas Quiz is a powerful tool within the Canvas Learning Management System (LMS), allowing instructors to create and manage a wide range of online assessments. From simple quizzes to complex final exams, Canvas Quiz offers flexibility with various question types such as multiple-choice, true/false, fill-in-the-blank, and essay-style questions. Teachers can configure settings like time limits, randomizing question order, and controlling access to the quiz, which helps in managing the testing environment. Canvas Quiz was developed by Instructure Inc., a company founded in 2008 with the goal of creating innovative learning tools for educational institutions. Benefits User-friendly interface the platform is intuitive and simple for both instructors and students to use. The platform was created using a programing languages. Including uby on Rails. The limitation Canvas includes some anti-cheating features like time limits and randomization, it doesn't have built-in proctoring tools.
+  
+Figure 2.7 Question Types                 Figure 2.7 Time limit                       
+Integrity Advocate
+Integrity Advocate is an online proctoring tool that helps maintain fairness in online exams while ensuring user privacy. Developed in 2014 in Canada it has become a reliable choice for educational institutions and organizations looking for a secure and ethical proctoring online exam solution One of its key strengths is its identity verification, test monitoring, and behavior tracking features. Unlike traditional proctoring tools that rely on intrusive video recording Integrity Advocate uses AI-powered analysis and human reviewers to monitor student activity This approach provides a comfortable and stress-free testing experience while ensuring academic integrity. Since the system depends on human review processing results may take some time. while it employs AI for monitoring it does not use strict AI-based detection which means some cheating methods might go unnoticed face and voice recognition would strengthen identity verification and make it harder for students to cheat. And also Tracks overall behavior promotes academic integrity supports training.      
+     
+Figure 2.8 Live protecting                  Figure 2.9 Face recognition
+
+Figure 2.10 Face recognition
+2.5 Comparison between Existing systems
+In online education have been developed to ensure honesty and fairness during online exams, each offering unique features and approaches. This comparison examines Examity, Respondus, Honorlock, Canvas Quiz, and Integrity Advocate based on their proctoring methods security measures and AI capabilities to maintain exam integrity.
+Examity and Honorlock both offer a hybrid approach, combining AI and live proctoring. Examity uses human proctors alongside AI to monitor student behavior, including facial recognition, environment scanning, and behavioral detection (e.g., looking away from the screen). This makes it a highly reliable solution but also resource-intensive due to the need for human proctors. Honorlock, on the other hand, integrates AI for suspicious behavior detection and adds device scanning to ensure that students do not use secondary devices, such as smartphones. However, while Honorlock’s AI is effective at detecting common cheating behaviors, it still faces privacy concerns, as it scans students’ environments in real time.
+Respondus uses a different approach by locking down the exam environment through its LockDown Browser. It prevents students from accessing other applications or websites during the exam, thus reducing opportunities for cheating.  Respondus lacks live proctoring and focuses mainly on technical restrictions. It uses AI to analyze webcam footage, detecting behaviors like students looking away from the screen or speaking to others. While this can help prevent cheating, the system cannot detect more complex forms of dishonesty, such as using unauthorized materials placed off-screen.
+2.6 Gap analysis
+Current online exam security systems, such as Examity, Respondus, Honorlock, and Canvas Quiz rely heavily on video surveillance behavior monitoring and browser lockdowns often using single biometric methods like facial recognition or basic AI algorithms to ensure exam integrity. these systems face limitations such as inaccurate face recognition in poor conditions privacy concerns due to constant video monitoring and false positives that can disrupt exams. the academic integrity tools like Integrity Advocate focus on promoting long-term ethical behavior and monitoring overall student activities but lack real-time exam monitoring or live proctoring during exams. The gap in these existing systems is the lack of a comprehensive solution that combines multiple layers of authentication. the bimodal biometric authentication system utilizing both face and voice recognition, addresses these gaps by offering enhanced security through two-factor authentication improved accuracy even in challenging environments and better privacy with less intrusive monitoring. this system provides a more student-friendly experience minimizing technical difficulties and offering a more reliable and efficient way to authenticate students thus ensuring stronger exam integrity and a more secure online exam process.
+2.7 Comparison between existing systems and proposed system
+Feature
+
+	Examity	Respondus	Honorlock
+
+	Canvas Quiz
+
+	Integrity Advocate
+
+	Proposed System
+Face Recognition	☑	❌	☑	❌	❌	☑
+Voice Recognition	❌	❌	❌	❌	❌	☑
+
+
+AI-Powered Monitoring	☑	❌	☑	❌	❌	☑
+Browser Lockdown	☑	☑	☑	☑	❌	❌
+Privacy Concerns
+
+	☑	☑	☑	☑	☑	☑
+Live Proctoring
+
+	☑	❌	❌	❌	❌	☑
+Behavioral Monitoring	☑	❌	☑	❌	☑	☑
+Table 2.1 Comparison between existing Systems and Proposed system
+2.8 Proposed Solutions Model
+The proposed system utilizes both face recognition and voice recognition to securely verify students during online exams. This dual approach is designed to be more accurate and secure compared to existing systems, which typically rely on only one method, such as video monitoring or facial recognition. By combining both verification methods, the system helps to minimize common issues such as false positives, privacy concerns, and challenges with accuracy under difficult conditions. This solution provides to detect potential cheating or impersonation, ensuring that exams are fair and secure. It also aims to be user-friendly for students, addressing common problems often seen with traditional proctoring systems, like camera malfunctions or browser lockdown issues. Furthermore, the system is compatible with existing online learning platforms, facilitating easy integration into current educational infrastructures. Designed to be less invasive, the system uses face and voice recognition to maintain student privacy while ensuring the integrity of the exam process. Unlike some existing systems, it avoids relying solely on invasive surveillance measures, offering a balance between security and respect for privacy. Overall, this approach offers a more reliable, accurate, and user-friendly way to uphold exam integrity while solving many of the issues faced by current proctoring systems.
+
+Figure 2.1 Proposed Solution
+CHAPTER THREE
+SYSTEMS ANALYSIS AND DESIGN
+3.1 User requirements gathering and analysis
+This chapter focuses on the requirements, analysis, and design of the Bimodal Biometric Authentication System for online exam security, detailing its functionality, tools, and techniques. It will outline the methodologies used to develop and deploy the system, along with the decision-making approaches guiding its implementation. Additionally, the chapter will present various diagrams that illustrate the system’s architecture, data flow, and biometric recognition processes from multiple perspectives, ensuring a comprehensive understanding of its operation and how it ensures the security and integrity of online exams.
+3.1.1 Requirement Gathering
+Our project requires a system capable of securely verifying students during online exams using bimodal biometric authentication (face and voice recognition). The system must be able to process biometric data in real time and accurately authenticate students, ensuring a high level of security during online exams. It should integrate seamlessly with existing online learning platforms, provide real-time monitoring to detect suspicious behavior or impersonation, and maintain a user-friendly experience for students. The system must ensure privacy by minimizing data exposure, comply with data protection regulations, and offer high accuracy in face and voice recognition, even in challenging environments (such as poor lighting or background noise).
+3.1.1.1 Preliminary Investigation
+Online education platforms and institutions face challenges in ensuring exam integrity, with issues such as cheating, impersonation, and unauthorized assistance during online exams. Existing systems like video surveillance and single biometric methods often face limitations, such as privacy concerns, accuracy issues in poor conditions, and susceptibility to false positives. These challenges have been identified through research and discussions with educational technology experts. The goal of this system is to enhance online exam security by using a bimodal biometric authentication approach (combining face and voice recognition). This will improve the accuracy of student identification, reduce the likelihood of impersonation, and ensure real-time monitoring of exam sessions, addressing the limitations of traditional online exam proctoring systems.
+3.1.1.2 Current Systems
+After analyzing existing online exam proctoring systems, we found that they struggle with accurately identifying complex cheating behaviors, often leading to high false positive rates or missed incidents. Some systems rely heavily on traditional methods, such as video surveillance or single biometric techniques (like facial recognition), which can be ineffective in difficult conditions, such as poor lighting or background interference. During discussions with educators and institutions, it was reported that existing systems often fail to effectively detect impersonation and cheating in real-time. Additionally, users expressed concerns about system usability, as many proctoring tools require significant technical setup and cause frustration for students, leading to inefficiencies in exam monitoring and security.
+3.1.1.3 The Limitations of the Current System
+The main limitations of current online exam proctoring systems include the difficulty of accurately detecting complex cheating behaviors, especially in cases of subtle or evolving tactics. Existing systems, which rely on single biometric methods (such as facial recognition) or video monitoring, often struggle with conditions like poor lighting, camera angle, or background interference. These limitations lead to a higher incidence of false positives (incorrectly flagging innocent actions as suspicious) and false negatives (failing to detect cheating or impersonation). Additionally, the current systems do not provide real-time, adaptive monitoring that can evolve with new cheating methods. As a result, they often require extensive manual intervention or post-exam analysis. With our proposed bimodal biometric authentication system, we aim to address these challenges by combining both face and voice recognition, offering a more reliable and accurate detection method that works well in diverse environments and ensures real-time, continuous monitoring, ultimately enhancing exam integrity and reducing errors.
+3.1.1.4 Data Gathering
+The development of the bimodal biometric authentication system for online exam security is based on various research studies and existing literature. These studies highlight advancements in biometric technologies like facial recognition and voice authentication, as well as the integration of machine learning for more accurate and secure authentication. Research on facial recognition emphasizes challenges such as accuracy under varying conditions, while voice recognition is seen as a complementary method to enhance security and reduce impersonation risks. Additionally, recent studies focus on bimodal biometric systems, combining multiple authentication methods to improve security, and underscore the importance of real-time monitoring to detect suspicious behaviors during exams. Data gathered from these studies inform the design of the proposed system, ensuring it overcomes limitations in current technologies and introduces new capabilities for more reliable and accurate online exam security.
+3.2 Requirement Analysis
+3.2.1 UML
+Use Case Diagram
+                   
+                   Figure 3.1 Use Case Diagram bimodal authentication system 
+                  
+                                 Figure 3.2 Sequence diagram
+
+3.2.2 Feasibility Study
+The challenge of implementing an accurate and efficient bimodal biometric authentication system for online exam security is solvable but comes with certain complexities. These include ensuring real-time authentication of students, minimizing false positives and providing seamless integration with existing online exam platforms. Additionally, it is crucial to handle varied environmental conditions (e.g., poor lighting for face recognition or background noise for voice recognition) to maintain high accuracy. to overcome these challenges, our proposed system will incorporate advanced machine learning algorithms for both face and voice recognition. By combining these technologies, we can enhance the system's reliability and accuracy, even in difficult conditions. Furthermore, the use of two-factor authentication (biometric face and voice recognition) will help address concerns about security while ensuring that the exam environment remains secure and private.
+3.2.3 Technical feasibility
+The technical feasibility of established technologies for speech and facial recognition makes the suggested system highly feasible in terms of technology. Face authentication is made reliable and accurate with the help of DeepFace, an open-source facial recognition framework. Exam identity verification for students may be easily integrated using the Django framework. On the other hand, trustworthy voice monitoring is offered by Yamnet, an audio categorization model that Google pre-trained. This technique ensures that students follow exam procedures by using a microphone to identify speech in real time. Given the criteria of our system, both technologies have a track record of success in their respective fields.
+3.2.2.1 Operational Feasibility
+Operationally speaking, the system is intended to improve the way administrators, teachers, and students administer exams. With comprehensive monitoring and reporting capabilities, administrators can effortlessly control exam integrity while managing user accounts, classes, and courses. Instructors may concentrate on assessing student performance thanks to the test production, scheduling, and real-time monitoring features that are simplified. The test interface is both safe and easy to use for students, guaranteeing that their identity is verified and that their performance is evaluated fairly. While it won't drastically change the present workflow, the addition of voice monitoring and face authentication will improve the exam's security and dependability. 
+3.2.2.2 Schedule Feasibility
+The estimated development time for the bimodal biometric authentication system is approximately six months or less. However, key stages such as training the machine learning models for both face and voice recognition, and integrating the system with existing online exam platforms, may require additional time. The core functionality of real-time authentication and monitoring will be implemented within the first two months. Ongoing improvements, such as optimizing model accuracy, user interface design, and system integration with multiple platforms, will continue throughout the development cycle to ensure optimal performance and security.
+3.2.2.3 Feasibility Report
+The project aims to develop a Bimodal Biometric Authentication System to ensure the integrity and security of online exams using facial and voice recognition technologies. This system will enable real-time student verification, making online exams more secure by preventing identity fraud and impersonation. The system is designed to work seamlessly with existing Learning Management Systems (LMS), ensuring a smooth experience for both students and administrators. The proposed system can be extended in the future to incorporate additional security features such as behavior analysis or other biometric methods to further enhance authentication. The primary and most feasible application of this system is to secure online exams, where the combination of face and voice recognition provides a reliable and efficient solution to overcome the limitations of current proctoring systems.
+3.3 Requirement Specification
+3.3.1 New Proposed System
+The proposed system will use advanced machine learning algorithms to verify student identities in real time during online exams through facial recognition and voice recognition. Developed in Python, the system will utilize frameworks such as TensorFlow and Scikit-learn to build and deploy the machine learning models. Once deployed, the system will function autonomously, requiring minimal human intervention. It will continuously learn from the data to improve accuracy over time. Additionally, the system will integrate easily with existing Learning Management Systems (LMS), allowing administrators to monitor the exam process and ensure exam integrity while being alerted to any suspicious activities.
+3.3.2 Solution Strategy
+The long-term objective is to create a scalable and secure solution for online exam integrity that can be widely adopted by educational institutions worldwide. By utilizing machine learning techniques, the system will continually enhance its ability to detect and prevent cheating or fraud during exams in real-time. As the system evolves, it will adapt to integrate with various online exam platforms, improving security for students and educators alike. The goal is to provide a solution that minimizes false positives, ensuring a smooth and accurate experience for both students and administrators.
+3.3.3 System Requirement Specification
+The system complexity and the operating environment determine the hardware and software requirements for developing the online examination system with face authentication and voice monitoring using Python and Django. Software requirements Operating system, Python, Django, MySQL, DeepFace,Yamnet Hardware requirements for this system Processor, RAM, Display Operating System.
+3.3.4 List of Events
+Incoming events will include student biometric data (facial images and voice samples) captured during the exam. This data will be processed and analyzed for identity verification and suspicious behavior detection.
+events will include:
+Alerts sent to both students and administrators if suspicious activity or cheating is detected. Reports and logs detailing the integrity status of the exam, which can be used for further analysis and system improvements.
+
+
+
+
+
+
+
+
+Chapter Four
+System Design and Implementation
+4.1 Introduction
+This chapter describes the overall design, coding approach, implementation, and testing of the Bimodal Biometric Authentication System Utilizing Face and Voice Recognition for Online Exam Security. The goal of the system is to enhance the integrity and security of online examinations by ensuring that only authenticated users can access the exam platform. the design phase outlines the architectural structure of the system, including both the user interface and the back-end logic. The coding section explains the tools, frameworks, and libraries used to develop the system functionalities. Implementation focuses on how the facial and voice recognition modules were integrated into a functional web application. Finally, the testing section highlights how the system was evaluated to verify its performance, reliability, and accuracy in different scenarios.
+4.2 Architectural Design
+The architectural design of the Bimodal Biometric Authentication System is centered around ensuring secure, reliable, and efficient authentication for online examinations. The system integrates two biometric modalities face recognition and voice recognition to provide dual-factor verification before allowing access to the exam portal. 
+                    
+                              Figure 4.1 System Architecture
+4.3 Coding
+The coding and technical implementation of the bimodal biometric authentication system. The system integrates facial recognition and voice detection to ensure secure and reliable access during online exams. It was developed using Django for the backend, with SQL database. DeepFace is used for face recognition, while YAMNet is used to detect voice activity throughout the exam session.
+from django.shortcuts import get_object_or_404, render, redirect
+from django.contrib import messages
+from admin_panel.models import Class, Student, Teacher
+import base64
+import pathlib
+import shutil
+from deepface import DeepFace
+# Choose role (admin/teacher/student)
+def choose_role(request):
+    if request.method == 'POST':
+        role = request.POST.get('role')
+        request.session['role'] = role
+        if role == 'admin':
+            return redirect('dashboard')
+        if role == 'teacher':
+            return redirect('login_teacher')
+        if role == 'student':
+            return redirect('login_student')
+    return render(request, 'choose_role.html')
+# Teacher login
+def login_teacher(request):
+    if request.method == 'POST':
+        username = request.POST['username']
+        password = request.POST['password']
+        try:
+            teacher = Teacher.objects.get(name=username)
+            if teacher.password == password:
+                request.session['teacher_id'] = teacher.pk
+                return redirect('teacher_dashboard', teacher_id=teacher.pk)
+            else:
+                messages.error(request, 'Invalid password.')
+        except Teacher.DoesNotExist:
+            messages.error(request, 'Teacher not found.')
+    return render(request, 'login_teacher.html')
+# Student login (by ID and class)
+def login_student(request):
+    if request.method == 'POST':
+        student_id = request.POST.get('student_id')
+        class_id = request.POST.get('class_id')
+        try:
+            _class = Class.objects.get(unique_id=class_id)
+            student = Student.objects.get(unique_id=student_id)
+            if student.class_id_id != _class.pk:
+                messages.error(request, 'Incorrect Class ID.')
+            request.session['student_id'] = student.pk
+            request.session['class_id'] = _class.pk
+            if not student.face_image:
+                return redirect('capture_face')
+This is the Student Authentication page facilitates secure student login through facial recognition. Students log in by providing their student ID. If it's their first login, they capture their face image, which is checked for uniqueness using DeepFace. Returning students verify their identity by comparing their live face with the stored image. Upon successful verification, they are redirected to their dashboard. The system ensures privacy by managing session data and cleaning up temporary images after each process.
+4.4 Training
+4.4.1 Facial Recognition
+Facial recognition is a biometric authentication technology that analyzes the unique features of a person’s face to verify their identity. In this project facial recognition is performed using DeepFace which is a pretrained model that leverages deep learning techniques to extract and compare facial features. DeepFace is a robust model trained on several large datasets making it highly accurate in recognizing faces under different conditions. Since the system aims to verify students based on facial images DeepFace’s pretrained model provides an effective and reliable solution that reduces the need for training a model from scratch. Before the model can process, face image preprocessing is necessary to ensure the images are in a format suitable for recognition. This includes steps such as image normalization where pixel values are scaled to a specific range to ensure consistency and alignment where facial features such as the eyes nose and mouth are positioned similarly in every image. These steps help the model focus on the most relevant facial features which is crucial for accurate recognition. Augmentation techniques such as rotating or flipping images can be applied to increase the diversity of the dataset improving the model's robustness to variations in facial appearances. Once the image is preprocessed DeepFace extracts feature vectors from the face and compares these vectors to those in the database. A match is identified if the similarity, score typically calculated using Euclidean distance falls below a certain threshold. For example, during student login the model compares the captured face image with the stored face image in the system. If the features align the student is granted access. One of the strengths of DeepFace is its ability to perform face verification with a high degree of accuracy even under challenging conditions such as varying lighting and face angles. The model might encounter issues when there are extreme variations such as changes in facial expressions which could potentially affect accuracy.
+4.4.2 Voice Recognition
+Voice recognition, also referred to as speaker recognition, is the process of identifying an individual based on distinct vocal features such as pitch, tone, rhythm, and speech patterns. In this system, YAMNet is utilized for voice recognition. YAMNet is a deep learning model trained on the extensive AudioSet dataset and is designed to classify a wide range of audio events. Although originally intended for general sound recognition, its strong capability to distinguish between different human vocal traits makes it suitable for speaker verification purposes within this project. YAMNet is built on a convolutional neural network architecture and processes input audio in 10-second clips, producing a probability distribution over a predefined set of sound classes. To use YAMNet effectively for speaker verification, the raw audio data must be preprocessed. This typically involves converting the audio into spectrograms or mel-frequency cepstral coefficients (MFCCs), which are detailed representations of the frequency spectrum. These features highlight both temporal and spectral voice characteristics that are unique to each speaker. Once processed, the model generates an audio embedding which can be compared with stored embeddings from previous authenticated sessions to verify identity. Also, the authentication, YAMNet is also applied to monitor voice activity during online exams. The system is designed to ensure that students remain silent throughout the test, and any detected speech is flagged as a potential violation of exam rules. This dual use of the model enhances both security and integrity within the system. The environmental noise and variations in speaking conditions can affect recognition accuracy. To mitigate these challenges, noise reduction techniques and controlled environments are recommended, ensuring consistent model performance and a smooth user experience.
+By combining these two pretrained models, the system offers a robust authentication mechanism that is both user-friendly and secure. The facial and voice recognition modules work in tandem to prevent impersonation and detect suspicious activity, making the platform highly effective for high-stakes online assessments. Facial recognition ensures that only the enrolled student is granted access at the beginning of the exam, while voice recognition continuously monitors the testing environment to detect any unauthorized speech or background conversations. This dual-layered approach significantly reduces the risk of academic dishonesty by verifying the user's identity and observing their behavior throughout the examination period. The integration of these technologies enhances the user experience by minimizing the need for manual proctoring or additional security hardware. Students can take their exams in familiar environments without feeling intrusive monitoring, while institutions can trust the system to enforce exam rules consistently. The reliability of the pretrained models DeepFace and YAMNet combined with proper preprocessing and implementation, ensures adaptability across different devices, environments, and user conditions. This makes the bimodal biometric authentication system not only a solution for current online education challenges but also a scalable model for future digital exam platforms.
+4.4.3 YAMNet Model Details
+This model, based on a large-scale audio dataset from AudioSet, is designed to classify a wide range of sound events. The dataset includes over 2 million human-labeled 10-second sound clips drawn from YouTube videos. The clips cover 527 sound classes and provide a rich and diverse set of audio examples for training robust audio classification models. The model is based on a convolutional neural network architecture and outputs a probability distribution over the sound classes for each 10-second input clip. Audio Set, created by Google Research, provides a comprehensive ontology of sound events. The dataset is segmented into three main parts: 
+Balanced Train: Contains 22,176 clips, ensuring balanced representation of classes. 
+Unbalanced Train: Contains 1,968,780 clips, with a natural class frequency distribution. 
+Evaluation: Contains 20,383 clips used for performance evaluation.
+4.4.4 DeepFace Model Details 
+DeepFace is a state-of-the-art facial recognition model developed by Facebook's AI research team. The model is built on deep convolutional neural networks and has achieved impressive results in various facial recognition benchmarks. It outputs a feature vector for each facial image, which is then used to match and verify identities. This model is designed to perform facial recognition tasks with high accuracy, making it ideal for securing online exams by verifying student identities. the DeepFace model was trained on a large-scale facial image dataset called VGGFace2. This dataset includes millions of images of thousands of celebrities, ensuring a diverse and extensive collection of facial data for robust model training. 
+VGGFace2 Dataset: Contains 3.31 million images of 9,131 subjects. The images exhibit large variations in pose, age, illumination, ethnicity, and profession, making the dataset comprehensive for training deep learning models for facial recognition.
+
+4.5 System Snapshots
+The following snapshots determine the main forms of the system with their important Capability that new system must achieve.
+
+			          Figure 4.2 Home Page
+The Admin Login page is the entry point for system administrators. It requires the admin to input their username and password to gain access to the system's backend functionalities. The design ensures that only authorized personnel can manage and oversee the examination processes.
+
+			         Figure 4.3 Admin Login
+
+The Admin Dashboard provides an overview of the system's current status, including the total number of students, teachers, classes, courses, and exams. It offers quick access to various administrative functions, allowing the admin to manage users, monitor exams, and oversee the overall operation of the system.
+
+			           Figure 4.4 Admin Dashboard
+The login interface for teachers, enabling them to access the system's functionalities pertinent to their role, including managing exams and monitoring student performance.
+
+Figure 4.5 Teacher Login
+                                 
+Displays essential information relevant to teachers, such as their courses, assigned exams, and student performance metrics.
+
+Figure 4.6 Teacher Dashboard
+The initial step for students involves logging in using their unique student ID and ClassID
+
+Figure 4.7 Student Logging
+Once the student logs in, the system captures their facial image to verify their identity. This step ensures that the student present is the one registered for the exam, reducing the chances of impersonation. The facial image is processed using the pre-trained DeepFace model to confirm the student's identity.
+                
+
+Figure 4.8 Student Login Verify Face
+When a student attempts to log in using someone else's credentials, the system captures the facial image and detects the discrepancy. This unauthorized access attempt is logged, and appropriate actions are taken to prevent such incidents. The robust security measures ensure that only the rightful student can access their exam.
+
+Figure 4.9 Student Trying to Login Another Student's
+		           
+4.5.1 Integration in the System
+The voice detection module in our system continuously monitors the audio input from the student's environment during the exam. It processes the audio data in real-time, classifies it using the YAMNet model, and triggers alerts if speech or other suspicious sounds are detected. This functionality helps ensure that the examination environment remains silent and free from unauthorized communication.
+
+Figure 4.10 Speech Detected During Exam
+4.6 Documentation
+This system Bimodal Biometric Authentication System, which uses face and voice recognition to secure online exams. It ensures that the system can be easily understood, operated, and extended by users and developers alike. For a sensitive application like exam security, proper documentation helps maintain accuracy in setup, smooth operation during live exams, and ease of troubleshooting. It also supports future upgrades such as adding new biometric features or improving the model’s performance.
+
+
+Chapter Five
+RECOMMENDATION & CONCLUSION
+5.1 Introduction
+This chapter summarizes the work completed throughout the development of the Bimodal Biometric Authentication System, which integrates facial and voice recognition technologies to enhance the security of online examinations. It revisits the primary goals of the project—preventing impersonation, improving the authenticity of student identities, and ensuring a secure digital examination environment—and explains how the implemented system fulfills those objectives.
+5.2 Conclusion
+The rapid adoption of online education and remote learning has highlighted the critical need for secure and reliable online examination systems. Traditional authentication methods, such as passwords and ID verification, are inadequate in addressing the sophisticated cheating techniques employed by some users. This thesis introduced an innovative biimodal biometric authentication system that leverages facial recognition via DeepFace and voice monitoring through YAMNet to enhance exam security. Through extensive research and development, the proposed system demonstrated substantial improvements in accuracy and reliability compared to existing methods. The combination of facial and voice biometrics provides a multi-layered security approach, making it significantly more challenging for unauthorized users to access the exam or engage in fraudulent activities. Real-time monitoring capabilities of the system ensure that any suspicious behavior is detected and addressed promptly, thus maintaining the credibility of the examination process. The experimental results validated the effectiveness of the proposed system, showing high accuracy rates in authenticating legitimate users and detecting unauthorized access attempts. The user-friendly interface and seamless integration with existing examination platforms further enhance the system's practicality and usability. The findings of this study underscore the potential of advanced biometric technologies in transforming online education by providing a secure, fair, and credible assessment environment. In conclusion, this study successfully developed a btimodal biometric authentication system that significantly improves the security and reliability of online examinations. The integration of facial recognition and voice monitoring offers a robust solution that addresses the shortcomings of traditional authentication methods, ensuring the integrity and fairness of the online assessment process.
+5.3 Contribution
+The Bimodal Biometric Authentication System developed in this project presents a meaningful contribution to the field of secure online examination platforms. By integrating both facial and voice recognition. This project not only implements pretrained models DeepFace for facial recognition and YAMNet for voice analysis but also demonstrates how these models can be adapted to function together in a real-world, web-based authentication system.This project contributes to academic and practical knowledge by showing how bimodal biometrics can be utilized efficiently in educational environments. It highlights the importance of user privacy, real-time processing, and secure data handling in digital learning systems.
+5.4 Limitations
+1. The accuracy of facial recognition can be affected by poor lighting or low-resolution webcams, which may result in difficulty identifying the student correctly.
+2. The system relies on pretrained models that are not specifically fine-tuned for online exam environments, which may cause inconsistencies in real-world scenarios.
+3. Sudden changes in lighting, movement of the face outside the camera frame, or multiple faces appearing in the feed can reduce the reliability of the system.
+4. The absence of advanced features like liveness detection makes the system more vulnerable to spoofing attempts using photos or pre-recorded videos.
+5.5 Future Enhancement
+While this study has made significant contributions to the field of biometric authentication for online exams, several areas warrant further exploration and development: 
+1. Expanding Modalities: Future research could investigate the integration of additional biometric modalities, such as fingerprint, iris recognition, or behavioral biometrics, to further enhance the system's robustness and security.
+2. Improving Real-Time Processing: Optimize the processing algorithms to reduce latency and improve the system's real-time monitoring capabilities. Enhancements in hardware and software performance could lead to faster and more accurate authentication and detection. 
+3. Addressing Edge Cases: Conduct studies to address edge cases and potential vulnerabilities, such as identical twins, high-quality voice mimicry, or other sophisticated spoofing techniques. Developing advanced algorithms and countermeasures to handle these scenarios will enhance the system's resilience. 
+4. Scalability and Performance: Focus on improving the system's scalability to handle large-scale deployments in educational institutions worldwide. Ensure that the system can maintain high performance and accuracy under heavy usage conditions. 
+5. Ethical and Legal Considerations: Continue exploring the ethical and legal implications of biometric authentication in online exams. Develop comprehensive frameworks and policies to ensure responsible and ethical use of biometric data, addressing privacy concerns and regulatory requirements. 
+6. Integration with Emerging Technologies: Investigate the potential integration of emerging technologies, such as blockchain for secure data storage and verification, artificial intelligence for adaptive learning and assessment, and the Internet of Things (IoT) for enhanced monitoring and control. 
+7. User Experience and Accessibility: Conduct user studies to further refine the system's user interface and improve accessibility for individuals with disabilities. Ensuring that the system is inclusive and user-friendly for all students will enhance its overall effectiveness and adoption.
+
+REFRENCES
+Ahmmed, S., Deming, C., Chen, S., & Lal, K. (2020). Django Web Development Framework: Powering theModernWeb.Retrievedfromhttps://www.researchgate.net/publication/375029922_Django_Web_Development_Framework_Powering_the_Modern_Web
+Alharbi, B., & Alshanbari, H. S. (2023). Face-voice based multimodal biometric authentication system via FaceNet and GMM. PeerJ Computer Science, 9, e1468. https://doi.org/10.7717/peerj-cs.1468
+Al-Ghonmein, A. M., Alemami, Y., Al-Moghrabi, K. G., & Atie, S. (2024). Enhancing online exam security: Encryption and authentication in Jordanian and international universities. International Journal of Electrical and Computer Engineering (IJECE). https://ijece.iaescore.com/index.php/IJECE/article/view/36491/17978
+Ally, S. (2022). Review of online examination security for the Moodle learning management system. ERIC. https://files.eric.ed.gov/fulltext/EJ1345408.pdf
+Amoako, P. Y. O., & Osunmakinde, I. O. (2020). Emerging bimodal biometrics authentication for non-venue-based assessments in open distance e-learning (ODeL) environments. International Journal of Technology Enhanced Learning, 10(2), 106287. https://www.inderscienceonline.com/doi/abs/10.1504/IJTEL.2020.106287
+Byahatti, P., & Shettar, M. S. (2020). Fusion strategies for multimodal biometric system using face and voice cues. IOP Conference Series: Materials Science and Engineering, 925(1), 012031. https://doi.org/10.1088/1757-899X/925/1/012031
+Cao, C., & Zhu, X. (2021). Secure online examination with biometric authentication and blockchain-based framework. Wireless Communications and Mobile Computing, 2021, 5058780. https://onlinelibrary.wiley.com/doi/pdf/10.1155/2021/505878
+Examity. (n.d.). Online proctoring and identity verification. Retrieved October 30, 2023, from https://www.examity.com/
+Honorlock. (n.d.). Online proctoring made human. Retrieved October 30, 2023, from https://honorlock.com/
+Instructure. (n.d.). Canvas quiz. Retrieved October 30, 2023, from https://www.canva.com/quiz-maker/
+Integrity Advocate. (n.d.). AI-powered exam proctoring and integrity solutions. Retrieved October 30, 2023, from https://www.integrityadvocate.com/
+Mane, J. S., & Bhosale, S. (2020). Advancements in biometric authentication systems: A comprehensive survey on internal traits, multimodal systems, and vein pattern biometrics. Journal of Industrial Engineering and Technology, 37(3), 319. https://www.iieta.org/journals/ria/paper/10.18280/ria.370319
+Merit, K., & Beladgham, M. (2024). Enhancing biometric security with bimodal deep learning and feature-level fusion of facial and voice data. Journal of Telecommunications and Information Technology, 2024, 1754. https://jtit.pl/jtit/article/view/1754
+Ngqondi, T., Maoneke, P. B., & Mauwa, H. (2021). A secure online exams conceptual framework for South African universities. Education and Information Technologies, 26(1), 2590291121000280. https://www.sciencedirect.com/science/article/pii/S2590291121000280
+Pranav, et al. (2023). Enhancing security with voice: A comprehensive review of AI-based biometric authentication systems. ResearchGate. https://www.researchgate.net/publication/382623983_Enhancing_Security_with_Voice_A_Comprehensive_Review_of_AI-Based_Biometric_Authentication_Systems
+Respondus. (n.d.). LockDown Browser and Respondus Monitor. Retrieved October 30, 2023, from https://web.respondus.com/
+Rukhiran, M., Wong-In, S., & Netinant, P. (2023). IoT-based biometric recognition systems in education for identity verification services: Quality assessment approach. IEEE Access, 11, 22767–22787. https://doi.org/10.1109/ACCESS.2023.3253024
+Šušter, I., & Ranisavljević, T. (2020). Optimization of MySQL Database. Retrieved from https://www.researchgate.net/publication/372039702_Optimization_of_MySQL_database
+Vallabhadas, D. K., Morampudi, M. K., Sandhya, M., Maheshwari, P., & Kadyan, M. (2023). Cancelable scheme for bimodal biometric authentication. Journal of Electronic Imaging, 32(1), 013027.https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-32/issue-1/013027/Cancelable-scheme-for-bimodal-biometric-authentication/10.1117/1.JEI.32.1.013027.full
+Wang, M., & Deng, W. (2020). Deep Face Recognition: A Survey. Retrieved from https://arxiv.org/pdf/1804.06655
+Yusuf, F. I. (2020). Examining the impact of COVID-19 on higher education in Mogadishu. Somali Public Agenda. https://somalipublicagenda.org/wpcontent/uploads/2020/07/SPA_Governance_Briefs_08_2020_ENGLISH.pdf#page=1.21
+
